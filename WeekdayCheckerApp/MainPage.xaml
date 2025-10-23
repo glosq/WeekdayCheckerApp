@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WeekdayCheckerApp.MainPage"
+             Title="Автоматически">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Label Text="Выберите день недели:" FontSize="18" />
+
+            <RadioButton GroupName="WeekdayGroup" Content="Понедельник" CheckedChanged="OnDayChanged" />
+            <RadioButton GroupName="WeekdayGroup" Content="Вторник"     CheckedChanged="OnDayChanged" />
+            <RadioButton GroupName="WeekdayGroup" Content="Среда"       CheckedChanged="OnDayChanged" />
+            <RadioButton GroupName="WeekdayGroup" Content="Четверг"     CheckedChanged="OnDayChanged" />
+            <RadioButton GroupName="WeekdayGroup" Content="Пятница"     CheckedChanged="OnDayChanged" />
+            <RadioButton GroupName="WeekdayGroup" Content="Суббота"     CheckedChanged="OnDayChanged" />
+            <RadioButton GroupName="WeekdayGroup" Content="Воскресенье" CheckedChanged="OnDayChanged" />
+
+            <Entry x:Name="ResultEntry" IsReadOnly="True" FontSize="16" BackgroundColor="LightGray" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

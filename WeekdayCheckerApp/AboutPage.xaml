@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WeekdayCheckerApp.AboutPage"
+             Title="О программе">
+
+    <ScrollView Padding="20">
+        <VerticalStackLayout Spacing="10">
+            <Label Text="Разработчик: Иванов Иван Иванович" FontSize="16" />
+            <Label Text="Номер работы: Практическая работа №4" FontSize="16" />
+            <Label Text="Задание:" FontSize="16" FontAttributes="Bold" />
+            <Label Text="Составить программу, которая в зависимости от дня недели выводит сообщение: рабочий день или выходной." 
+                   FontSize="14" LineBreakMode="WordWrap" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

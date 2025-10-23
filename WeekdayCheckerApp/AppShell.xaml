@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="WeekdayCheckerApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:WeekdayCheckerApp"
+    Shell.FlyoutBehavior="Disabled">
+
+    <!-- Вкладка 1: Автоматический расчёт -->
+    <TabBar>
+        <Tab Title="Автоматически" Icon="dotnet_bot.png">
+            <ShellContent ContentTemplate="{DataTemplate local:MainPage}" />
+        </Tab>
+
+        <!-- Вкладка 2: Ручной расчёт -->
+        <Tab Title="Вручную" Icon="dotnet_bot.png">
+            <ShellContent ContentTemplate="{DataTemplate local:ManualPage}" />
+        </Tab>
+
+        <!-- Вкладка 3: О программе -->
+        <Tab Title="О программе" Icon="dotnet_bot.png">
+            <ShellContent ContentTemplate="{DataTemplate local:AboutPage}" />
+        </Tab>
+    </TabBar>
+</Shell>

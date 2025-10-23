@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WeekdayCheckerApp.ManualPage"
+             Title="Вручную">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Label Text="Выберите день недели:" FontSize="18" />
+
+            <RadioButton GroupName="WeekdayGroup2" x:Name="MonBtn" Content="Понедельник" CheckedChanged="OnInputChanged" />
+            <RadioButton GroupName="WeekdayGroup2" x:Name="TueBtn" Content="Вторник"     CheckedChanged="OnInputChanged" />
+            <RadioButton GroupName="WeekdayGroup2" x:Name="WedBtn" Content="Среда"       CheckedChanged="OnInputChanged" />
+            <RadioButton GroupName="WeekdayGroup2" x:Name="ThuBtn" Content="Четверг"     CheckedChanged="OnInputChanged" />
+            <RadioButton GroupName="WeekdayGroup2" x:Name="FriBtn" Content="Пятница"     CheckedChanged="OnInputChanged" />
+            <RadioButton GroupName="WeekdayGroup2" x:Name="SatBtn" Content="Суббота"     CheckedChanged="OnInputChanged" />
+            <RadioButton GroupName="WeekdayGroup2" x:Name="SunBtn" Content="Воскресенье" CheckedChanged="OnInputChanged" />
+
+            <Button Text="Рассчитать" Clicked="OnCalculateClicked" Margin="0,20" />
+
+            <Entry x:Name="ResultEntry" IsReadOnly="True" FontSize="16" BackgroundColor="LightGray" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
